@@ -1,0 +1,27 @@
+version: 2
+
+sources:
+  - name: HR
+    database: HR
+    schema: hr
+    tables:
+      - name: suppliers
+        description: "This table contains supplier information."
+      - name: products
+        description: "This table contains product information."
+      - name: purchase_orders
+        description: "This table contains purchase order information."
+      - name: purchase_order_items
+        description: "This table contains purchase order item information."
+      - name: inventory
+        description: "This table contains inventory information."
+      - name: shipments
+        description: "This table contains shipment information."
+      - name: customers
+        description: "This table contains customer information."
+      - name: sales_orders
+        description: "This table contains sales order information."
+      - name: sales_order_items
+        description: "This table contains sales order item information."
+      - name: warehouse_master
+        description: "This table contains warehouse master information."
